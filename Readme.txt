@@ -27,3 +27,6 @@ restore it or you can say restore last clean version of the file.
 
 9. git restore --staged file_name (to discard the changes from the staging area which are going to be the part of the next commit and remove the changes from the file and move it back to the working area )
 
+// working area vs staging area : working area is like a rough sheet where we do rough work and staging area is like a answer sheet where we do the final work
+
+// git rm vs git restore : git rm is used to remove files from the working area and staging area to the untracked area whereas git restore is used to remove changes from the staging area to the working area.
