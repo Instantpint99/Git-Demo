@@ -48,3 +48,16 @@ Remote connection : It helps you to link 2 git repositories for uploading and do
 
 
 15. git remote set-url <name of the remote> <link of the repo> : This command helps us to change the link of the remote connection.
+
+16. git add <file1> <file2> <file3> : This command adds multiple files to the staging area.
+
+17 git add . : This command adds all the files to the staging area
+
+18. git pull <remote name> <branch name> : downloads the latest changes from the branch of the remote repository to the local repo. ex : git pull origin main
+
+##### Recommended practice to follow :
+    -> make changes 
+    -> git add file_name
+    -> git commit -m "your commit msg"
+    -> git push
+
